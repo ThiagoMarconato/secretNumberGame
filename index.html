@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>JS Game</title>
+</head>
+
+<body>
+    <main class="game-shell">
+        <section class="game-card" aria-label="Jogo do número secreto">
+            <div class="game-card__content">
+                <div class="game-card__info">
+                    <p class="game-card__eyebrow">Desafio lógico</p>
+
+                    <div class="game-card__text">
+                        <h1>Adivinhe o <span class="game-card__highlight">número secreto</span></h1>
+                        <p class="text-paragraph">Escolha um número entre 1 a 10</p>
+                    </div>
+
+                    <label class="visually-hidden" for="guessInput">Digite seu chute</label>
+                    <input id="guessInput" type="number" min="1" max="10" class="game-card__input" placeholder="Digite aqui">
+
+                    <div class="game-card__buttons">
+                        <button onclick="checkGuess()" class="game-card__button game-card__button--primary">Chutar</button>
+                        <button onclick="restartGame()" id="restart" class="game-card__button game-card__button--secondary" disabled>Novo jogo</button>
+                    </div>
+                </div>
+
+                <div class="game-card__visual" aria-hidden="true">
+                    <img src="./img/ia.png" alt="" class="game-card__person">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
